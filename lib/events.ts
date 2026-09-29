@@ -233,11 +233,25 @@ export const EVENTS: LodgeEvent[] = [
     accentColor: '#8b2020',
   },
   {
+    date: '2026-10-06',
+    title: 'Stated Meeting',
+    time: '7:30 PM Meeting',
+    note: '265 Pine St, Englewood, FL',
+    type: 'meeting',
+  },
+  {
     date: '2026-10-17',
     title: 'Spaghetti Dinner',
     time: '5:00 PM – 7:00 PM',
     note: '265 Pine St, Englewood, FL',
     type: 'community',
+  },
+  {
+    date: '2026-10-20',
+    title: 'Stated Meeting',
+    time: '7:30 PM Meeting',
+    note: '265 Pine St, Englewood, FL',
+    type: 'meeting',
   },
 ]
 
