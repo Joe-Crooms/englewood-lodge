@@ -61,6 +61,7 @@ export default function HomePage() {
 
   const upcoming = getUpcomingEvents(today)
   const pastFundraisers = getPastFundraisers(today)
+  const nextMeeting = upcoming.find((e) => e.title === 'Stated Meeting')
 
   return (
     <>
@@ -494,19 +495,82 @@ export default function HomePage() {
             </div>
             <p style={{ color: 'var(--text-light)', fontStyle: 'italic', fontSize: '0.92rem' }}>
               Curious about joining?{' '}
-              <Link href="#contact" style={{
+              <Link href="#join" style={{
                 color: 'var(--gold)',
                 fontFamily: 'var(--font-display)',
                 fontSize: '0.8rem',
                 fontWeight: 700,
                 textDecoration: 'none',
               }}>
-                Contact Us →
+                Join Us for Dinner →
               </Link>
             </p>
           </div>
         </section>
       </div>
+
+      {/* JOIN US FOR DINNER */}
+      <section id="join" style={{ background: 'var(--warm-white)' }}>
+        <div className="section-inner">
+          <div className="section-label">Interested in Becoming a Mason?</div>
+          <h2>Join Us for Dinner</h2>
+          <div className="section-rule" />
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+            gap: 32,
+            alignItems: 'start',
+          }}>
+            <div>
+              <p style={{ lineHeight: 1.85, marginBottom: 18, fontSize: '0.98rem' }}>
+                The best way to learn about Freemasonry is to meet the men who practice it. If you&rsquo;ve ever
+                wondered what Masonry is about, we invite you to join us for dinner before one of our stated meetings.
+              </p>
+              <p style={{ lineHeight: 1.85, marginBottom: 18, fontSize: '0.98rem' }}>
+                Sit down with the brothers, share a meal, and ask whatever questions you have. There&rsquo;s no
+                obligation and no pressure &mdash; just good food and good company.
+              </p>
+              <p style={{ lineHeight: 1.85, marginBottom: 28, fontSize: '0.92rem', color: 'var(--text-light)', fontStyle: 'italic' }}>
+                Dinner is open to guests. The meeting that follows at 7:30 PM is for Master Masons only.
+              </p>
+              <Link href="#contact" className="btn btn-gold">Let Us Know You&rsquo;re Coming</Link>
+            </div>
+
+            <div style={{
+              background: 'white',
+              border: '1px solid var(--border)',
+              borderTop: '3px solid var(--gold)',
+              borderRadius: '0 0 6px 6px',
+              padding: '24px 22px',
+            }}>
+              {[
+                ['When', '1st & 3rd Tuesday of each month'],
+                ['Dinner', '6:30 PM'],
+                ['Where', '265 Pine St, Englewood, FL'],
+                ...(nextMeeting ? [['Next Dinner', formatEventDate(nextMeeting.date)]] : []),
+              ].map(([label, value]) => (
+                <div key={label} style={{ marginBottom: 16 }}>
+                  <p style={{
+                    fontFamily: 'var(--font-display)',
+                    fontSize: '0.6rem',
+                    fontWeight: 700,
+                    letterSpacing: '0.2em',
+                    textTransform: 'uppercase',
+                    color: 'var(--text-light)',
+                    marginBottom: 4,
+                  }}>{label}</p>
+                  <p style={{
+                    fontFamily: 'var(--font-display)',
+                    fontSize: '0.95rem',
+                    fontWeight: 700,
+                    color: label === 'Next Dinner' ? 'var(--gold)' : 'var(--navy)',
+                  }}>{value}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* CONTACT */}
       <ContactSection />

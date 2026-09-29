@@ -167,7 +167,7 @@ export default function ChickenBBQPage() {
                 marginBottom: 40,
               }}>
                 <iframe
-                  src="https://docs.google.com/forms/d/e/1FAIpQLSeJRgaOaURbWlUFXYHxZwKoJZyXv0ErqikgERUtiYb6rYV8MQ/viewform?embedded=true"
+                  src={`https://docs.google.com/forms/d/e/1FAIpQLSeJRgaOaURbWlUFXYHxZwKoJZyXv0ErqikgERUtiYb6rYV8MQ/viewform?embedded=true&entry.2049053534=${encodeURIComponent(formatEventDate(next.date))}`}
                   width="100%"
                   height="620"
                   style={{ border: 'none', display: 'block' }}

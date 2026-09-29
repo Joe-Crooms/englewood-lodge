@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { href: '/#events', label: 'Events' },
   { href: '/#officers', label: 'Officers' },
   { href: '/#what-is-a-mason', label: 'What is a Mason?' },
+  { href: '/#join', label: 'Join Us' },
   { href: '/#contact', label: 'Contact' },
 ]
 

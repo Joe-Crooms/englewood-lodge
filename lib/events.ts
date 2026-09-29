@@ -145,14 +145,14 @@ export const EVENTS: LodgeEvent[] = [
   {
     date: '2026-05-19',
     title: 'Stated Meeting',
-    time: '7:30 PM Meeting',
+    time: '6:30 PM Dinner · 7:30 PM Meeting',
     note: '265 Pine St, Englewood, FL',
     type: 'meeting',
   },
   {
     date: '2026-06-02',
     title: 'Stated Meeting',
-    time: '7:30 PM Meeting',
+    time: '6:30 PM Dinner · 7:30 PM Meeting',
     note: '265 Pine St, Englewood, FL',
     type: 'meeting',
   },
@@ -211,7 +211,7 @@ export const EVENTS: LodgeEvent[] = [
   {
     date: '2026-07-21',
     title: 'Stated Meeting',
-    time: '7:30 PM Meeting',
+    time: '6:30 PM Dinner · 7:30 PM Meeting',
     note: '265 Pine St, Englewood, FL',
     type: 'meeting',
   },
@@ -235,7 +235,7 @@ export const EVENTS: LodgeEvent[] = [
   {
     date: '2026-10-06',
     title: 'Stated Meeting',
-    time: '7:30 PM Meeting',
+    time: '6:30 PM Dinner · 7:30 PM Meeting',
     note: '265 Pine St, Englewood, FL',
     type: 'meeting',
   },
@@ -249,7 +249,7 @@ export const EVENTS: LodgeEvent[] = [
   {
     date: '2026-10-20',
     title: 'Stated Meeting',
-    time: '7:30 PM Meeting',
+    time: '6:30 PM Dinner · 7:30 PM Meeting',
     note: '265 Pine St, Englewood, FL',
     type: 'meeting',
   },
