@@ -278,3 +278,14 @@ export function formatEventDate(dateStr: string): string {
     year: 'numeric',
   })
 }
+
+// "Saturday, October 3, 2026" — the exact format the BBQ Apps Script matches on
+export function formatEventDateLong(dateStr: string): string {
+  const [y, m, d] = dateStr.split('-').map(Number)
+  return new Date(y, m - 1, d).toLocaleDateString('en-US', {
+    weekday: 'long',
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric',
+  })
+}

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { EVENTS, formatEventDate } from '@/lib/events'
+import { EVENTS, formatEventDate, formatEventDateLong } from '@/lib/events'
 
 // Render per request so registration closes on schedule without a redeploy
 export const dynamic = 'force-dynamic'
@@ -167,7 +167,7 @@ export default function ChickenBBQPage() {
                 marginBottom: 40,
               }}>
                 <iframe
-                  src={`https://docs.google.com/forms/d/e/1FAIpQLSeJRgaOaURbWlUFXYHxZwKoJZyXv0ErqikgERUtiYb6rYV8MQ/viewform?embedded=true&entry.2049053534=${encodeURIComponent(formatEventDate(next.date))}`}
+                  src={`https://docs.google.com/forms/d/e/1FAIpQLSeJRgaOaURbWlUFXYHxZwKoJZyXv0ErqikgERUtiYb6rYV8MQ/viewform?embedded=true&entry.2049053534=${encodeURIComponent(formatEventDateLong(next.date))}`}
                   width="100%"
                   height="620"
                   style={{ border: 'none', display: 'block' }}
