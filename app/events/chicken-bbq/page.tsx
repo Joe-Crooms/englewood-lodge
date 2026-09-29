@@ -10,27 +10,27 @@ export const metadata: Metadata = {
   description: 'Monthly chicken BBQ fundraiser at Englewood Lodge No. 360. $15 donation, 11:30 AM–1:00 PM, 265 Pine St.',
 }
 
-function getBbqDates(today: Date) {
+// Registration closes at 11:59 PM Eastern the night before each BBQ
+// (i.e. midnight going into the event day), whatever day the BBQ falls on.
+function registrationCloses(dateStr: string): Date {
+  const [y, m, d] = dateStr.split('-').map(Number)
+  return new Date(y, m - 1, d)
+}
+
+function getBbqDates(nowEastern: Date) {
   const bbqEvents = EVENTS.filter((e) => e.type === 'community' && e.title.toLowerCase().includes('bbq'))
-  const cutoffMs = 24 * 60 * 60 * 1000
-  const todayMs = today.getTime()
+  const isOpen = (e: (typeof bbqEvents)[number]) => nowEastern < registrationCloses(e.date)
 
-  const upcoming = bbqEvents.filter((e) => {
-    const d = new Date(e.date + 'T00:00:00')
-    return d.getTime() - todayMs > cutoffMs
-  })
-
-  const past = bbqEvents.filter((e) => {
-    const d = new Date(e.date + 'T00:00:00')
-    return d.getTime() - todayMs <= cutoffMs
-  })
+  const upcoming = bbqEvents.filter(isOpen)
+  const past = bbqEvents.filter((e) => !isOpen(e))
 
   return { next: upcoming[0] ?? null, upcoming, past: past.reverse() }
 }
 
 export default function ChickenBBQPage() {
-  const today = new Date()
-  const { next, past } = getBbqDates(today)
+  // Eastern wall-clock time, so the cutoff doesn't depend on the server's timezone
+  const nowEastern = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/New_York' }))
+  const { next, past } = getBbqDates(nowEastern)
 
   return (
     <>
