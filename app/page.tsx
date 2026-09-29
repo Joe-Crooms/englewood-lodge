@@ -1,6 +1,9 @@
 import Link from 'next/link'
 import { getUpcomingEvents, getPastFundraisers, formatEventDate } from '@/lib/events'
 
+// Render per request so upcoming events roll off without a redeploy
+export const dynamic = 'force-dynamic'
+
 const EMBLEM = (
   <svg viewBox="0 0 200 210" width="80" height="84" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <path d="M 93,14 C 88,10 80,13 80,20 L 22,178 L 30,182 L 100,30 Z" fill="#c8a84b"/>

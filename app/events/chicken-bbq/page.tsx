@@ -2,6 +2,9 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { EVENTS, formatEventDate } from '@/lib/events'
 
+// Render per request so registration closes on schedule without a redeploy
+export const dynamic = 'force-dynamic'
+
 export const metadata: Metadata = {
   title: 'Monthly Chicken BBQ — Englewood Lodge No. 360',
   description: 'Monthly chicken BBQ fundraiser at Englewood Lodge No. 360. $15 donation, 11:30 AM–1:00 PM, 265 Pine St.',
