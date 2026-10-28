@@ -116,7 +116,7 @@ FUNDRAISERS:
 - Annual Sporting Clays for Vets — supports local disabled veterans & first responders
 - Annual Duffers Golf Tournament — community fundraiser
 - Chicken BBQ — monthly community events, $15 donation, 11:30 AM–1:00 PM
-- Brunswick Stew fundraisers — support the scholarship foundation
+- Brunswick Stew fundraisers — support the scholarship foundation. $10 per quart (freezable containers). To order, call or text 804-305-9635 with name, phone number and number of quarts; order by the deadline to guarantee it. Prepay by Zelle to Karenann (727) 504-7366. Details: TheEnglewoodLodge.com/events/brunswick-stew
 
 ABOUT FREEMASONRY:
 Freemasonry is the world's oldest and largest fraternity. It is built on Brotherhood, Relief, and Truth — helping men become better and, through that, making their communities better. Members come from all walks of life, united by a belief in a higher power and shared values of honesty, integrity, and charity. Masonry traces its roots to the stonemason guilds of the Middle Ages; Benjamin Franklin, George Washington, Paul Revere, and John Hancock were all Masons.
