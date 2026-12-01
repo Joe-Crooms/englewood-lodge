@@ -297,6 +297,16 @@ export const EVENTS: LodgeEvent[] = [
     note: '265 Pine St, Englewood, FL',
     type: 'meeting',
   },
+  {
+    date: '2026-12-05',
+    title: 'Chicken BBQ',
+    time: '11:30 AM – 1:00 PM',
+    note: '$15.00 Donation · 265 Pine St, Englewood, FL',
+    type: 'community',
+    link: '/events/chicken-bbq',
+    linkText: '🍗 Pre-Register →',
+    accentColor: '#8b2020',
+  },
 ]
 
 export function getUpcomingEvents(today: Date): LodgeEvent[] {
