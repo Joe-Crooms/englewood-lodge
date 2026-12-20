@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { resend, FROM_ADDRESS, ADMIN_EMAIL } from '@/lib/email'
 import type { ChatMessage, LeadData } from '@/lib/chat'
+import { isJunkChat } from '@/lib/chat-junk'
 
 function escHtml(str: string): string {
   return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
@@ -19,6 +20,11 @@ export async function POST(request: NextRequest) {
 
   const { messages, lead, page } = body
   if (!Array.isArray(messages) || messages.length < 2) {
+    return NextResponse.json({ ok: true })
+  }
+
+  // Skip gibberish / spam chats; anything with contact details still sends.
+  if (isJunkChat(messages, lead)) {
     return NextResponse.json({ ok: true })
   }
 
