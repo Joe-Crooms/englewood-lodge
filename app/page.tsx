@@ -61,7 +61,7 @@ export default function HomePage() {
 
   const upcoming = getUpcomingEvents(today)
   const pastFundraisers = getPastFundraisers(today)
-  const nextMeeting = upcoming.find((e) => e.title === 'Stated Meeting')
+  const nextMeeting = upcoming.find((e) => e.type === 'meeting' && e.time.includes('Dinner'))
 
   return (
     <>

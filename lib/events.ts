@@ -307,6 +307,48 @@ export const EVENTS: LodgeEvent[] = [
     linkText: '🍗 Pre-Register →',
     accentColor: '#8b2020',
   },
+  {
+    date: '2027-01-05',
+    title: 'Stated Meeting & Installation of 2027 Officers',
+    time: '6:30 PM Dinner · 7:30 PM Meeting',
+    note: '265 Pine St, Englewood, FL',
+    type: 'meeting',
+  },
+  {
+    date: '2027-01-12',
+    title: 'Degree Practice',
+    time: '6:30 PM – 7:30 PM',
+    note: '265 Pine St, Englewood, FL',
+    type: 'practice',
+  },
+  {
+    date: '2027-01-16',
+    title: 'Spaghetti Dinner',
+    time: '5:00 PM – 7:00 PM',
+    note: '265 Pine St, Englewood, FL',
+    type: 'community',
+  },
+  {
+    date: '2027-01-19',
+    title: 'Stated Meeting',
+    time: '6:30 PM Dinner · 7:30 PM Meeting',
+    note: '265 Pine St, Englewood, FL',
+    type: 'meeting',
+  },
+  {
+    date: '2027-01-26',
+    title: 'Officers Meeting',
+    time: '6:30 PM – 7:00 PM',
+    note: '265 Pine St, Englewood, FL',
+    type: 'practice',
+  },
+  {
+    date: '2027-01-26',
+    title: 'Degree Practice',
+    time: '7:00 PM – 8:00 PM',
+    note: '265 Pine St, Englewood, FL',
+    type: 'practice',
+  },
 ]
 
 export function getUpcomingEvents(today: Date): LodgeEvent[] {
